@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<!--
+Created with IncludeHelp XML Sitemap Generator
+https://www.includehelp.com/tools/xml-sitemap-generator.aspx
+ -->
+<url>
+	<loc>https://www.dailyezdoorstep.com/about</loc>
+	<lastmod>2026-10-24</lastmod>
+	<changefreq>daily</changefreq>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://dailyezdoorstep.com/product/6</loc>
+	<lastmod>2026-10-24</lastmod>
+	<changefreq>daily</changefreq>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://www.dailyezdoorstep.com/signin</loc>
+	<lastmod>2026-10-24</lastmod>
+	<changefreq>daily</changefreq>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://dailyezdoorstep.com/term-and-conditions</loc>
+	<lastmod>2026-10-24</lastmod>
+	<changefreq>daily</changefreq>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://www.dailyezdoorstep.com/privacy-policy</loc>
+	<lastmod>2026-10-24</lastmod>
+	<changefreq>daily</changefreq>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://www.dailyezdoorstep.com/contact-us</loc>
+	<lastmod>2026-10-24</lastmod>
+	<changefreq>daily</changefreq>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://www.dailyezdoorstep.com/product/7</loc>
+	<lastmod>2026-10-24</lastmod>
+	<changefreq>daily</changefreq>
+	<priority>1.0</priority>
+</url>
+</urlset>
