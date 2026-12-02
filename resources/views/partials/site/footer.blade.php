@@ -60,7 +60,6 @@
         $cmsData = App\Models\CmsPages::where('status','1')->get();
         ?>
         <div class="col-12 col-md-2">
-            <h6 class="company-title pl-20">{{__('lang.page_company')}}</h6>
             <ul class="company-ul pl-20">
 
 
