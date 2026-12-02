@@ -2206,6 +2206,7 @@ class TranslationsKeywordInArabicSeeder extends Seeder
             'page_about' => 'صفحة من نحن',
             'page_privacy_policy' => 'سياسة الخصوصية',
             'page_term_and_condition' => 'الشروط والأحكام',
+            'page_account_deletion' => 'حذف الحساب',
             'page_contact_us' => 'اتصل بنا',
             'stripe_please_correct_the_erros_and_try_again' => 'يرجى تصحيح الأخطاء والمحاولة مرة أخرى',
             'stripe_expiration_year' => 'سنة الانتهاء',

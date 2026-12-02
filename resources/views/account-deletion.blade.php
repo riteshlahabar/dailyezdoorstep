@@ -12,9 +12,9 @@
         <div class="row">
             <div class="col-md-12">
                 <div class="about-content">
-                    <h1>{{$data->page_title}}</h1>
+                    <h1>{{$data->page_title ?? __('lang.account_deletion_title')}}</h1>
                     <div class="about-content-inner">
-                        <p><?php echo $data->description; ?></p>
+                        <p><?php echo $data->description ?? ''; ?></p>
                     </div>
                 </div>
             </div>

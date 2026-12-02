@@ -82,6 +82,12 @@
                 <li style="line-height: 35px;"><a href="{{url('term-and-conditions')}}" style="line-height: 20px;">{{__('lang.page_term_and_condition')}}</a></li>
               @endif
             @endforeach
+
+            @foreach ($cmsData as $page)
+                @if($page->page_name == 'account-deletion')
+                <li style="line-height: 35px;"><a href="{{url('account-delete')}}" style="line-height: 20px;">{{__('lang.page_account_deletion')}}</a></li>
+                @endif
+            @endforeach
             @endif
 
                 <li style="line-height: 35px;"><a href="{{url('contact-us')}}" style="line-height: 20px;">{{__('lang.page_contact_us')}}</a></li>

@@ -1212,6 +1212,8 @@ class TranslationsKeywordSeeder extends Seeder
             'page_about' => 'About Page',
             'page_privacy_policy' => 'Privacy Policy Page',
             'page_term_and_condition' => 'Terms and Conditions Page',
+            'page_account_deletion' => 'Account Deletion',
+            'account_deletion_title' => 'Account Deletion',
             'page_contact_us' => 'Contact Us Page',
             'stripe_please_correct_the_erros_and_try_again' => 'Please correct the errors and try again',
             'stripe_expiration_year' => 'Expiration Year',

@@ -31,7 +31,12 @@ class CmsContentsSeeder extends Seeder
             'description' => 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
             'page_title' => 'Terms & Conditions',
         ],
-        
+        [
+            'page_name' => 'account-deletion',
+            'description' => 'Please update this content from Admin > CMS > Account Deletion.',
+            'page_title' => 'Account Deletion',
+        ],
+
         // Add more CMS content data as needed
     ];
 
